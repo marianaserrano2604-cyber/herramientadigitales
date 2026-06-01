@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo y Programación</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #eefaf0;
+            color: #2d3a2d;
+            line-height: 1.7;
+        }
+
+        header{
+            background: linear-gradient(90deg, #2e8b57, #3cb371);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        header h1{
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        header p{
+            font-size: 1.2rem;
+        }
+
+        main{
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section{
+            background-color: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        h2{
+            color: #2e8b57;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid #cdeed5;
+            padding-bottom: 0.5rem;
+        }
+
+        p{
+            text-align: justify;
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        ul{
+            margin-left: 1.5rem;
+        }
+
+        li{
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+
+        .apps{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card{
+            background-color: #f4fff6;
+            border: 2px solid #cdeed5;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: scale(1.03);
+        }
+
+        .card img{
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            background-color: white;
+            padding: 1rem;
+        }
+
+        .card-content{
+            padding: 1.5rem;
+        }
+
+        .card-content h3{
+            color: #2e8b57;
+            margin-bottom: 1rem;
+        }
+
+        .boton{
+            display: inline-block;
+            margin-top: 1rem;
+            background: linear-gradient(90deg, #2e8b57, #3cb371);
+            color: white;
+            padding: 0.8rem 1.2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .boton:hover{
+            background: linear-gradient(90deg, #3cb371, #2e8b57);
+        }
+
+        footer{
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Desarrollo y Programación</h1>
+        <p>Herramientas utilizadas para crear software, aplicaciones y páginas web</p>
+    </header>
+
+    <main>
+
+        <!-- DEFINICION -->
+        <section>
+
+            <h2>¿Qué es el desarrollo y programación?</h2>
+
+            <p>
+                El desarrollo y programación es el proceso de crear aplicaciones, programas, videojuegos, sistemas y páginas web mediante el uso de lenguajes de programación y herramientas digitales especializadas.
+            </p>
+
+            <p>
+                Gracias a la programación es posible desarrollar tecnologías que facilitan la vida diaria, automatizan tareas y permiten crear soluciones digitales para diferentes problemas.
+            </p>
+
+        </section>
+
+        <!-- FUNCIONES -->
+        <section>
+
+            <h2>Funciones del desarrollo y programación</h2>
+
+            <ul>
+                <li>Crear aplicaciones móviles y programas.</li>
+                <li>Diseñar páginas web y plataformas digitales.</li>
+                <li>Automatizar procesos y tareas.</li>
+                <li>Desarrollar videojuegos y software.</li>
+                <li>Resolver problemas mediante código.</li>
+                <li>Crear bases de datos y sistemas informáticos.</li>
+                <li>Mejorar la innovación tecnológica.</li>
+            </ul>
+
+        </section>
+
+        <!-- CARACTERISTICAS -->
+        <section>
+
+            <h2>Características principales</h2>
+
+            <ul>
+                <li><strong>Lógica:</strong> Utiliza razonamiento lógico para resolver problemas.</li>
+
+                <li><strong>Creatividad:</strong> Permite crear proyectos tecnológicos innovadores.</li>
+
+                <li><strong>Precisión:</strong> El código debe escribirse correctamente.</li>
+
+                <li><strong>Automatización:</strong> Facilita tareas mediante programas automáticos.</li>
+
+                <li><strong>Actualización constante:</strong> Las tecnologías evolucionan continuamente.</li>
+
+                <li><strong>Trabajo colaborativo:</strong> Varias personas pueden trabajar juntas en proyectos digitales.</li>
+            </ul>
+
+        </section>
+
+        <!-- APLICACIONES -->
+        <section>
+
+            <h2>Aplicaciones de desarrollo y programación</h2>
+
+            <div class="apps">
+
+                <!-- VISUAL STUDIO CODE -->
+                <div class="card">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" alt="Visual Studio Code">
+
+                    <div class="card-content">
+
+                        <h3>Visual Studio Code</h3>
+
+                        <p>
+                            Es un editor de código desarrollado por Microsoft utilizado para programar aplicaciones, páginas web y software.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para escribir, editar y ejecutar código en diferentes lenguajes de programación como HTML, CSS, JavaScript y Python.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Ayuda a estudiantes a practicar programación, desarrollar proyectos escolares y aprender distintos lenguajes de programación.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Gratuito.
+                        </p>
+
+                        <a href="https://code.visualstudio.com/" target="_blank" class="boton">
+                            Ir a Visual Studio Code
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- APACHE NETBEANS -->
+                <div class="card">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Apache_NetBeans_Logo.svg" alt="Apache NetBeans">
+
+                    <div class="card-content">
+
+                        <h3>Apache NetBeans</h3>
+
+                        <p>
+                            Es un entorno de desarrollo integrado utilizado principalmente para programar en Java.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para desarrollar aplicaciones de escritorio, programas y proyectos orientados a objetos.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Facilita el aprendizaje de programación orientada a objetos y el desarrollo de aplicaciones escolares.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Gratuito.
+                        </p>
+
+                        <a href="https://netbeans.apache.org/" target="_blank" class="boton">
+                            Ir a Apache NetBeans
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- ECLIPSE IDE -->
+                <div class="card">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Eclipse-Luna-Logo.svg" alt="Eclipse IDE">
+
+                    <div class="card-content">
+
+                        <h3>Eclipse IDE</h3>
+
+                        <p>
+                            Es un entorno de desarrollo utilizado principalmente para programar en Java y otros lenguajes.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para crear software, aplicaciones y programas mediante herramientas avanzadas de programación.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Permite practicar programación avanzada y desarrollar proyectos educativos tecnológicos.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Gratuito.
+                        </p>
+
+                        <a href="https://www.eclipse.org/ide/" target="_blank" class="boton">
+                            Ir a Eclipse IDE
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- GITHUB -->
+                <div class="card">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt="GitHub">
+
+                    <div class="card-content">
+
+                        <h3>GitHub</h3>
+
+                        <p>
+                            Plataforma utilizada para almacenar, compartir y colaborar en proyectos de programación.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para guardar código, trabajar en equipo y controlar versiones de proyectos digitales.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Ayuda a estudiantes a colaborar en proyectos escolares y aprender trabajo colaborativo en programación.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Tiene versión gratuita y planes desde aproximadamente $80 MXN al mes.
+                        </p>
+
+                        <a href="https://github.com/" target="_blank" class="boton">
+                            Ir a GitHub
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- ANDROID STUDIO -->
+                <div class="card">
+
+                    <img src="https://developer.android.com/static/studio/images/new-studio-logo-1_1920.png" alt="Android Studio">
+
+                    <div class="card-content">
+
+                        <h3>Android Studio</h3>
+
+                        <p>
+                            Es la plataforma oficial de Google para desarrollar aplicaciones móviles Android.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para diseñar, programar y probar aplicaciones móviles para dispositivos Android.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Permite aprender desarrollo móvil y crear aplicaciones para proyectos escolares y profesionales.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Gratuito.
+                        </p>
+
+                        <a href="https://developer.android.com/studio" target="_blank" class="boton">
+                            Ir a Android Studio
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+<!-- RECURSOS INTERACTIVOS -->
+
+<section>
+
+```
+<h2>En esta sección podrás encontrar videos, podcast y juego para que puedas aprender de manera más divertida</h2>
+
+<div style="text-align:center;">
+
+    <h3 style="color:#2e8b57; margin-bottom:15px;">
+        Video explicativo
+    </h3>
+
+    <iframe
+        width="700"
+        height="400"
+        src="https://www.youtube.com/embed/EtJ9Xp800l4"
+        title="Video Desarrollo y Programación"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
+    <br><br>
+
+   <h3 style="color:#2e8b57; margin-bottom:15px;">
+    Mini Podcast
+</h3>
+
+<iframe
+    width="700"
+    height="400"
+    src="https://www.youtube.com/embed/HDcuMgHjfYc"
+    title="Mini Podcast Desarrollo y Programación"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+    <br><br>
+
+    <h3 style="color:#2e8b57; margin-bottom:15px;">
+        Juego Interactivo
+    </h3>
+
+    <a href="https://desarrolloyprogramacion.my.canva.site/"
+       target="_blank"
+       class="boton">
+        Iniciar Juego
+    </a>
+
+</div>
+```
+
+</section>
+
+    </main>
+
+</section>
+
+    <footer>
+        <p>Página informativa sobre desarrollo y programación | 2026</p>
+    </footer>
+
+</body>
+</html>

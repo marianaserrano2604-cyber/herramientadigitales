@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procesadores de Texto</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f8f4;
+            color: #333;
+        }
+
+        header{
+            background: #2E8B57;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1{
+            margin: 0;
+        }
+
+        .contenedor{
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .tema{
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .apps{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card{
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover{
+            transform: scale(1.03);
+        }
+
+        .card img{
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        .card h2{
+            color: #2E8B57;
+        }
+
+        .boton{
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #2E8B57;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .boton:hover{
+            background: #256b45;
+        }
+
+        footer{
+            background: #1f1f1f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Procesadores de Texto</h1>
+</header>
+
+<div class="contenedor">
+
+    <section class="tema">
+
+        <h2>¿Qué son los procesadores de texto?</h2>
+
+        <p>
+            Los procesadores de texto son programas diseñados para crear, editar y organizar documentos digitales. 
+            Estas herramientas permiten escribir trabajos, agregar imágenes, corregir errores y dar formato a textos.
+        </p>
+
+        <h3>Funciones principales</h3>
+
+        <p>
+            Redactar documentos, insertar imágenes y tablas, corregir ortografía, guardar archivos 
+            y compartir trabajos digitales.
+        </p>
+
+        <h3>Características</h3>
+
+        <p>
+            Edición sencilla, herramientas de diseño, compatibilidad con diferentes formatos, almacenamiento 
+            en la nube y trabajo colaborativo.
+        </p>
+
+        <h3>Importancia</h3>
+
+        <p>
+            Son fundamentales en la educación y el trabajo porque facilitan la creación de tareas, reportes, 
+            investigaciones y proyectos de manera profesional.
+        </p>
+
+    </section>
+
+    <section class="apps">
+
+        <!-- Microsoft Word -->
+        <div class="card">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwYnDzMwOWQV3ivoWoGWwGaOx-xv-mOJX5A&s" alt="Microsoft Word">
+
+            <h2>Microsoft Word</h2>
+
+            <p>
+                Procesador de texto muy utilizado para crear documentos profesionales.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Facilita realizar tareas, reportes y proyectos escolares.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Tiene versión de prueba. Microsoft 365 desde aproximadamente $189 MXN al mes.
+            </p>
+
+            <a class="boton" href="https://www.microsoft.com/es-mx/microsoft-365/word" target="_blank">
+                Ir a Microsoft Word
+            </a>
+
+        </div>
+
+        <!-- Google Docs -->
+        <div class="card">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS33KAgdpXRZrMacrXrwhBQLUDuR-6pg_qPw&s" alt="Google Docs">
+
+            <h2>Google Docs</h2>
+
+            <p>
+                Editor de documentos en línea que permite trabajar en tiempo real.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Permite compartir tareas y trabajar en equipo fácilmente.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Gratuito con cuenta de Google.
+            </p>
+
+            <a class="boton" href="https://docs.google.com/" target="_blank">
+                Ir a Google Docs
+            </a>
+
+        </div>
+
+        <!-- LibreOffice Writer -->
+        <div class="card">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/LibreOffice_Logo_Flat.svg" alt="LibreOffice Writer">
+
+            <h2>LibreOffice Writer</h2>
+
+            <p>
+                Procesador de texto gratuito y de código abierto incluido en LibreOffice.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Permite realizar trabajos escolares sin necesidad de pagar licencias.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Totalmente gratuito.
+            </p>
+
+            <a class="boton" href="https://www.libreoffice.org/" target="_blank">
+                Ir a LibreOffice Writer
+            </a>
+
+        </div>
+
+        <!-- WPS Writer -->
+        <div class="card">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4asvMK4H2JILkB-y_JHF5AQLNZcyH9I4V8g&s" alt="WPS Writer">
+
+            <h2>WPS Writer</h2>
+
+            <p>
+                Herramienta de edición de texto compatible con archivos de Microsoft Word.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Facilita crear y editar tareas desde computadora o celular.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Tiene versión gratuita. Plan Premium desde aproximadamente $120 MXN al mes.
+            </p>
+
+            <a class="boton" href="https://www.wps.com/es-ES/" target="_blank">
+                Ir a WPS Writer
+            </a>
+
+        </div>
+
+        <!-- Apple Pages -->
+        <div class="card">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOxcJROTwGvsljSZlQveGYUQKIusLKlQuqag&s" alt="Apple Pages">
+
+            <h2>Apple Pages</h2>
+
+            <p>
+                Procesador de texto de Apple diseñado para crear documentos modernos y creativos.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Ayuda a diseñar trabajos y presentaciones con estilo profesional.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Gratuito para usuarios de dispositivos Apple.
+            </p>
+
+            <a class="boton" href="https://www.apple.com/mx/pages/" target="_blank">
+                Ir a Apple Pages
+            </a>
+
+        </div>
+
+    </section>
+<!-- RECURSOS INTERACTIVOS -->
+
+<section class="tema">
+
+```
+<h2>En esta sección podrás encontrar videos, podcast y juego para que puedas aprender de manera más divertida</h2>
+
+<div style="text-align:center;">
+
+    <h3 style="color:#2E8B57;">Video explicativo</h3>
+
+    <iframe
+        width="700"
+        height="400"
+        src="https://www.youtube.com/embed/qh9P1FQNnB8"
+        title="Video Procesadores de Texto"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
+    <br><br>
+
+    <h3 style="color:#2E8B57;">Mini Podcast</h3>
+
+<iframe
+    width="400"
+    height="700"
+    src="https://www.youtube.com/embed/wvrKNFpOWsI"
+    title="Mini Podcast Procesadores de Texto"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+    <br><br>
+
+    <h3 style="color:#2E8B57;">Juego Interactivo</h3>
+
+    <a href="https://desarrolloyprogramacion.my.canva.site/ca6ttm5kntxzfca6"
+       target="_blank"
+       class="boton">
+        Iniciar Juego
+    </a>
+
+</div>
+```
+
+</section>
+
+</div>
+
+<footer>
+    <p>Proyecto HTML - Procesadores de Texto</p>
+</footer>
+
+</body>
+</html>

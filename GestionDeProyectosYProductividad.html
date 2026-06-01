@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Proyectos y Productividad</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #eefaf0;
+            color: #2d3a2d;
+            line-height: 1.7;
+        }
+
+        header{
+            background: linear-gradient(90deg, #2e8b57, #3cb371);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        header h1{
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        header p{
+            font-size: 1.2rem;
+        }
+
+        main{
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section{
+            background-color: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        h2{
+            color: #2e8b57;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid #cdeed5;
+            padding-bottom: 0.5rem;
+        }
+
+        p{
+            text-align: justify;
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        ul{
+            margin-left: 1.5rem;
+        }
+
+        li{
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+
+        .apps{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card{
+            background-color: #f4fff6;
+            border: 2px solid #cdeed5;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: scale(1.03);
+        }
+
+        .card img{
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            background-color: white;
+            padding: 1rem;
+        }
+
+        .card-content{
+            padding: 1.5rem;
+        }
+
+        .card-content h3{
+            color: #2e8b57;
+            margin-bottom: 1rem;
+        }
+
+        .boton{
+            display: inline-block;
+            margin-top: 1rem;
+            background: linear-gradient(90deg, #2e8b57, #3cb371);
+            color: white;
+            padding: 0.8rem 1.2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .boton:hover{
+            background: linear-gradient(90deg, #3cb371, #2e8b57);
+        }
+
+        footer{
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Gestión de Proyectos y Productividad</h1>
+        <p>Herramientas digitales para organizar tareas, proyectos y trabajo colaborativo</p>
+    </header>
+
+    <main>
+
+        <!-- DEFINICION -->
+        <section>
+
+            <h2>¿Qué es la gestión de proyectos y productividad?</h2>
+
+            <p>
+                La gestión de proyectos y productividad consiste en organizar, planificar y administrar tareas para alcanzar objetivos de manera eficiente y ordenada mediante herramientas digitales especializadas.
+            </p>
+
+            <p>
+                Estas plataformas ayudan a estudiantes, empresas y equipos de trabajo a mejorar la organización, comunicación y control de actividades, permitiendo aumentar la productividad y optimizar el tiempo.
+            </p>
+
+        </section>
+
+        <!-- FUNCIONES -->
+        <section>
+
+            <h2>Funciones principales</h2>
+
+            <ul>
+                <li>Organizar tareas y actividades.</li>
+                <li>Administrar proyectos y equipos de trabajo.</li>
+                <li>Planificar objetivos y fechas importantes.</li>
+                <li>Facilitar la comunicación entre integrantes.</li>
+                <li>Dar seguimiento al progreso de proyectos.</li>
+                <li>Mejorar la productividad y administración del tiempo.</li>
+                <li>Compartir archivos y documentos.</li>
+            </ul>
+
+        </section>
+
+        <!-- CARACTERISTICAS -->
+        <section>
+
+            <h2>Características principales</h2>
+
+            <ul>
+                <li><strong>Organización:</strong> Permiten administrar tareas y proyectos fácilmente.</li>
+
+                <li><strong>Trabajo colaborativo:</strong> Varias personas pueden trabajar en línea al mismo tiempo.</li>
+
+                <li><strong>Accesibilidad:</strong> Funcionan desde computadoras y dispositivos móviles.</li>
+
+                <li><strong>Productividad:</strong> Ayudan a ahorrar tiempo y mejorar el rendimiento.</li>
+
+                <li><strong>Seguimiento:</strong> Permiten monitorear avances y pendientes.</li>
+
+                <li><strong>Automatización:</strong> Facilitan procesos mediante recordatorios y herramientas inteligentes.</li>
+            </ul>
+
+        </section>
+
+        <!-- APLICACIONES -->
+        <section>
+
+            <h2>Aplicaciones de gestión de proyectos y productividad</h2>
+
+            <div class="apps">
+
+                <!-- TRELLO -->
+                <div class="card">
+
+                    <img src="https://cdn.worldvectorlogo.com/logos/trello.svg" alt="Trello">
+
+                    <div class="card-content">
+
+                        <h3>Trello</h3>
+
+                        <p>
+                            Plataforma de organización basada en tableros y tarjetas para administrar proyectos y tareas.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para organizar actividades, crear listas de tareas y colaborar en proyectos.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Ayuda a estudiantes a organizar tareas escolares, trabajos en equipo y fechas de entrega.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Tiene versión gratuita y planes desde aproximadamente $110 MXN al mes.
+                        </p>
+
+                        <a href="https://trello.com/es" target="_blank" class="boton">
+                            Ir a Trello
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- ASANA -->
+                <div class="card">
+
+                    <img src="https://cdn.worldvectorlogo.com/logos/asana-1.svg" alt="Asana">
+
+                    <div class="card-content">
+
+                        <h3>Asana</h3>
+
+                        <p>
+                            Herramienta digital utilizada para gestionar proyectos, tareas y equipos de trabajo.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para planificar actividades, asignar tareas y monitorear avances.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Facilita la organización de proyectos escolares y el trabajo colaborativo entre estudiantes.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Tiene versión gratuita y planes desde aproximadamente $220 MXN al mes.
+                        </p>
+
+                        <a href="https://asana.com/es" target="_blank" class="boton">
+                            Ir a Asana
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- NOTION -->
+                <div class="card">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png" alt="Notion">
+
+                    <div class="card-content">
+
+                        <h3>Notion</h3>
+
+                        <p>
+                            Plataforma todo en uno para tomar notas, organizar proyectos y gestionar información.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para crear apuntes, bases de datos, calendarios y proyectos organizados.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Ayuda a estudiantes a organizar apuntes, tareas, horarios y proyectos escolares.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Tiene versión gratuita y planes desde aproximadamente $190 MXN al mes.
+                        </p>
+
+                        <a href="https://www.notion.so/es-es" target="_blank" class="boton">
+                            Ir a Notion
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- MONDAY -->
+                <div class="card">
+
+                    <img src="https://1000logos.net/wp-content/uploads/2022/02/Monday-Com-Logo.jpg" alt="Monday.com">
+
+                    <div class="card-content">
+
+                        <h3>Monday.com</h3>
+
+                        <p>
+                            Plataforma de gestión de trabajo utilizada para organizar proyectos y tareas empresariales.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para administrar proyectos, equipos y flujos de trabajo.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Facilita la administración de trabajos escolares y proyectos colaborativos.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Tiene prueba gratuita y planes desde aproximadamente $240 MXN al mes.
+                        </p>
+
+                        <a href="https://monday.com/lang/es/" target="_blank" class="boton">
+                            Ir a Monday.com
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- CLICKUP -->
+                <div class="card">
+
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.kZrzzv_p3dyh7AMJOpk-NgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="ClickUp">
+
+                    <div class="card-content">
+
+                        <h3>ClickUp</h3>
+
+                        <p>
+                            Herramienta de productividad utilizada para administrar tareas, documentos y proyectos.
+                        </p>
+
+                        <p>
+                            <strong>¿Para qué funciona?</strong><br>
+                            Sirve para organizar actividades, establecer metas y trabajar en equipo.
+                        </p>
+
+                        <p>
+                            <strong>¿Cómo ayuda académicamente?</strong><br>
+                            Ayuda a estudiantes a administrar tareas escolares y mejorar la organización académica.
+                        </p>
+
+                        <p>
+                            <strong>Costo:</strong><br>
+                            Tiene versión gratuita y planes desde aproximadamente $140 MXN al mes.
+                        </p>
+
+                        <a href="https://clickup.com/" target="_blank" class="boton">
+                            Ir a ClickUp
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+<!-- RECURSOS INTERACTIVOS -->
+
+<section>
+
+```
+<h2>En esta sección podrás encontrar videos, podcast y juego para que puedas aprender de manera más divertida</h2>
+
+<div style="text-align:center;">
+
+    <h3 style="color:#2e8b57; margin-bottom:15px;">
+        Video explicativo
+    </h3>
+
+    <iframe
+        width="700"
+        height="400"
+        src="https://www.youtube.com/embed/Xsvyppfj0qw"
+        title="Video Gestión de Proyectos y Productividad"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
+    <br><br>
+
+   <h3 style="color:#2e8b57; margin-bottom:15px;">
+    Mini Podcast
+</h3>
+
+<iframe
+    width="700"
+    height="400"
+    src="https://www.youtube.com/embed/Bbcn5WAVmSQ"
+    title="Mini Podcast Gestión de Proyectos y Productividad"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+    <br><br>
+
+    <h3 style="color:#2e8b57; margin-bottom:15px;">
+        Juego Interactivo
+    </h3>
+
+    <a href="https://es.educaplay.com/recursos-educativos/29392792-gestion_de_proyectos_y_productividad.html"
+       target="_blank"
+       class="boton">
+        Iniciar Juego
+    </a>
+
+</div>
+```
+
+</section>
+
+    </main>
+
+    <footer>
+        <p>Página informativa sobre gestión de proyectos y productividad | 2026</p>
+    </footer>
+
+</body>
+</html>

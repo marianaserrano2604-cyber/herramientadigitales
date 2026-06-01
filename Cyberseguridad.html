@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberseguridad</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f8f4;
+            color: #333;
+        }
+
+        header{
+            background: #2E8B57;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1{
+            margin: 0;
+        }
+
+        .contenedor{
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .tema{
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .apps{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card{
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover{
+            transform: scale(1.03);
+        }
+
+        .card img{
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        .card h2{
+            color: #2E8B57;
+        }
+
+        .boton{
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #2E8B57;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .boton:hover{
+            background: #256b45;
+        }
+
+        footer{
+            background: #1f1f1f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cyberseguridad</h1>
+</header>
+
+<div class="contenedor">
+
+    <section class="tema">
+
+        <h2>¿Qué es la Cyberseguridad?</h2>
+
+        <p>
+            La cyberseguridad es el conjunto de herramientas, prácticas y tecnologías utilizadas para 
+            proteger dispositivos, redes y datos digitales contra ataques informáticos, virus y accesos no autorizados.
+        </p>
+
+        <h3>Funciones principales</h3>
+
+        <p>
+            Detectar amenazas, proteger información, analizar redes, prevenir ataques y mantener seguros 
+            los sistemas digitales.
+        </p>
+
+        <h3>Características</h3>
+
+        <p>
+            Protección de datos, monitoreo constante, análisis de redes, prevención de malware 
+            y seguridad en internet.
+        </p>
+
+        <h3>Importancia</h3>
+
+        <p>
+            La cyberseguridad es fundamental para proteger información personal y académica, 
+            además de prevenir riesgos digitales en computadoras y redes.
+        </p>
+
+    </section>
+
+    <section class="apps">
+
+        <!-- Wireshark -->
+        <div class="card">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Wireshark_Icon.png" alt="Wireshark">
+
+            <h2>Wireshark</h2>
+
+            <p>
+                Herramienta de análisis de redes que permite monitorear paquetes de datos en tiempo real.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Ayuda a aprender sobre redes y análisis de tráfico digital.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Totalmente gratuito.
+            </p>
+
+            <a class="boton" href="https://www.wireshark.org/" target="_blank">
+                Ir a Wireshark
+            </a>
+
+        </div>
+
+        <!-- Kaspersky -->
+        <div class="card">
+
+            <img src="https://static.vecteezy.com/system/resources/previews/060/100/961/non_2x/kaspersky-logo-free-download-kaspersky-logo-kaspersky-antivirus-logo-free-png.png" alt="Kaspersky">
+
+            <h2>Kaspersky</h2>
+
+            <p>
+                Antivirus y sistema de protección contra amenazas digitales y malware.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Protege archivos, tareas y dispositivos utilizados para estudiar.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Planes desde aproximadamente $350 MXN al año.
+            </p>
+
+            <a class="boton" href="https://www.kaspersky.com.mx/" target="_blank">
+                Ir a Kaspersky
+            </a>
+
+        </div>
+
+        <!-- Nmap -->
+        <div class="card">
+
+            <img src="https://www.linuxadictos.com/wp-content/uploads/nmap-logo.jpg" alt="Nmap">
+
+            <h2>Nmap</h2>
+
+            <p>
+                Herramienta de escaneo de redes utilizada para analizar dispositivos y puertos.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Permite practicar análisis de redes y seguridad informática.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Gratuito y de código abierto.
+            </p>
+
+            <a class="boton" href="https://nmap.org/" target="_blank">
+                Ir a Nmap
+            </a>
+
+        </div>
+
+        <!-- Malwarebytes -->
+        <div class="card">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrAe8qX7CbTMxAdjXP9mvNNQY9_Covll_rkg&s" alt="Malwarebytes">
+
+            <h2>Malwarebytes</h2>
+
+            <p>
+                Software de protección que detecta y elimina virus, malware y amenazas digitales.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Mantiene seguros los archivos y documentos escolares.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Tiene versión gratuita. Planes desde aproximadamente $100 MXN al mes.
+            </p>
+
+            <a class="boton" href="https://www.malwarebytes.com/es/" target="_blank">
+                Ir a Malwarebytes
+            </a>
+
+        </div>
+
+        <!-- Cisco Packet Tracer -->
+        <div class="card">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Cisco_logo.svg" alt="Cisco Packet Tracer">
+
+            <h2>Cisco Packet Tracer</h2>
+
+            <p>
+                Simulador de redes utilizado para aprender configuración y administración de redes.
+            </p>
+
+            <p>
+                <strong>Ayuda académicamente:</strong> Facilita practicar redes y seguridad informática de manera virtual.
+            </p>
+
+            <p>
+                <strong>Precio:</strong> Gratuito para estudiantes registrados en Cisco Networking Academy.
+            </p>
+
+            <a class="boton" href="https://www.netacad.com/" target="_blank">
+                Ir a Cisco Packet Tracer
+            </a>
+
+        </div>
+
+    </section>
+<!-- RECURSOS INTERACTIVOS -->
+
+<section class="tema">
+
+```
+<h2>En esta sección podrás encontrar videos, podcast y juego para que puedas aprender de manera más divertida</h2>
+
+<div style="text-align:center;">
+
+    <h3 style="color:#2E8B57;">Video explicativo</h3>
+
+    <iframe
+        width="700"
+        height="400"
+        src="https://www.youtube.com/embed/M0ki3IOSHYg"
+        title="Video Cyberseguridad"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
+    <br><br>
+
+    ```html
+<h3 style="color:#2E8B57;">Mini Podcast</h3>
+
+<iframe
+    width="400"
+    height="700"
+    src="https://www.youtube.com/embed/9Sr3O0VY8PM"
+    title="Mini Podcast Cyberseguridad"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+```
+
+
+    <br><br>
+
+    <h3 style="color:#2E8B57;">Juego Interactivo</h3>
+
+    <a href="https://desarrolloyprogramacion.my.canva.site/ca6ves1cbp0p8316"
+       target="_blank"
+       class="boton">
+        Iniciar Juego
+    </a>
+
+</div>
+```
+
+</section>
+
+</div>
+
+<footer>
+    <p>Proyecto HTML - Cyberseguridad</p>
+</footer>
+
+</body>
+</html>
